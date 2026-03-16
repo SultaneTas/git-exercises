@@ -1,0 +1,10 @@
+Git Exercise Day 1
+
+Name: Tas
+Date: 16.03.2026
+
+Today I learned:
+- git clone
+- git branch
+- git commit
+- git push
